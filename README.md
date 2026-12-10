@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧬 Pan-Cancer Tumour-Type Classification
+# Pan-Cancer Tumour-Type Classification
 
 ### What Near-Perfect Accuracy Does and Does Not Show on the UCI TCGA Pan-Cancer RNA-Seq Dataset: Leakage, Equivalence, Conformal Reliability and Data Efficiency
 
@@ -11,8 +11,9 @@
 ![Git LFS](https://img.shields.io/badge/Git%20LFS-data.csv-F64935?logo=git&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-[![Live results explorer](https://img.shields.io/badge/Live-results%20explorer-6495ED?style=for-the-badge&logo=githubpages&logoColor=white)](https://nishthaakalia.github.io/pan-cancer-classification/)
-[![SSRN preprint](https://img.shields.io/badge/Preprint-SSRN%207736178-3E6FD8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)
+[![Live results explorer](https://img.shields.io/badge/Live-results%20explorer-2E4FA8?style=for-the-badge&logo=githubpages&logoColor=white)](https://nishthaakalia.github.io/pan-cancer-classification/)
+[![SSRN preprint](https://img.shields.io/badge/Preprint-SSRN%207736178-1F3A8A?style=for-the-badge&logo=readthedocs&logoColor=white)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)
+[![Portfolio website](https://img.shields.io/badge/Portfolio-nishthaakalia.github.io-E8B04A?style=for-the-badge&logo=googlechrome&logoColor=0F1B3D)](https://nishthaakalia.github.io/)
 
 [![Screenshot of the live Pan-Cancer results explorer](docs/screenshots/site_top.png)](https://nishthaakalia.github.io/pan-cancer-classification/)
 
@@ -22,7 +23,7 @@
 
 ---
 
-## 🙋‍♀️ What I built
+## What I built
 This is my research archive for the Pan-Cancer tumour-type study, published and maintained by me, **Nishtha Kalia**.
 
 - **Co-authored** the preprint [*Leakage Hidden Behind the Ceiling?*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178) (SSRN, 2026), which reports the leakage audit, equivalence tests, calibration and conformal analyses in this repository.
@@ -31,20 +32,20 @@ This is my research archive for the Pan-Cancer tumour-type study, published and 
 - **Built** an [interactive results explorer](https://nishthaakalia.github.io/pan-cancer-classification/) (static site, no backend) with a data-efficiency slider, a leaky-vs-in-fold leakage view, conformal coverage and a PCA tumour map with marker genes, generated from the real data.
 - **Documented** the work with an extended `docs/` set and a figure gallery in [`docs/screenshots/`](docs/screenshots/).
 
-## 🔬 Research highlights
-This repository is part of my research portfolio: see **[🔬 Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#--research-experience)** for all my projects and publications.
+## Research highlights
+This repository is part of my research portfolio: see **[Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#research-experience)** for all my projects and publications.
 - Co-authored the preprint [Leakage Hidden Behind the Ceiling? Equivalence, Conformal Reliability and Data Efficiency on the UCI TCGA Pan-Cancer RNA-Seq Dataset](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178) ([SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)).
 - Published the research archive (Git LFS dataset), a reproducible quickstart and the [live results explorer](https://nishthaakalia.github.io/pan-cancer-classification/).
 - Research carried out during the joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML.
 
-## 📌 Overview
+## Overview
 The UCI *gene expression cancer RNA-Seq* dataset (801 TCGA tumours × 20,531 genes, five cancer types: BRCA, COAD,
 KIRC, LUAD, PRAD) is widely used to report near-perfect tumour-type classification. This study asks **what such
 accuracies can and cannot support**. It does not propose a new classifier. Instead it audits leakage, compares models
 with equivalence statistics, measures calibration and conformal reliability, and studies data efficiency, with code
 that regenerates every number and figure.
 
-## 🔑 Key findings
+## Key findings
 *(all numbers are taken from `CHANGES.md` and the paper in this repository)*
 
 | Question | Finding |
@@ -60,7 +61,7 @@ that regenerates every number and figure.
 
 See [`docs/results.md`](docs/results.md) for the full list.
 
-## 🖼️ Screenshots and figures
+## Screenshots and figures
 Paper figures and quickstart plots were produced by code; the page screenshots were taken from the deployed site.
 
 | | |
@@ -70,7 +71,7 @@ Paper figures and quickstart plots were produced by code; the page screenshots w
 | ![Quickstart: conformal coverage](docs/screenshots/quickstart_conformal.png) | ![Quickstart: data efficiency](docs/screenshots/quickstart_data_efficiency.png) |
 | ![Explorer: tumour map (PCA)](docs/screenshots/site_explorer_map.png) | ![Explorer: data efficiency](docs/screenshots/site_explorer_efficiency.png) |
 
-## 🚀 Quickstart
+## Quickstart
 ```bash
 git lfs install
 git clone https://github.com/nishthaakalia/pan-cancer-classification.git
@@ -102,10 +103,10 @@ python run_all.py             # full run
 ```
 Details: [`docs/reproducing.md`](docs/reproducing.md).
 
-## 🌐 Live results explorer
+## Live results explorer
 [https://nishthaakalia.github.io/pan-cancer-classification/](https://nishthaakalia.github.io/pan-cancer-classification/) is a static page (HTML, CSS and JavaScript only; no backend, no sign-up). Its data file is built from the real data and quickstart results by [`web/build_data.py`](web/build_data.py).
 
-## 📂 Repository structure
+## Repository structure
 ```
 index.html, web/          static results explorer (GitHub Pages)
 quickstart/               reproducible quickstart pipeline, requirements.txt, results and figures
@@ -121,7 +122,7 @@ explainer/                plain-language summary
 docs/                     extended documentation and screenshots
 ```
 
-## 📚 Documentation
+## Documentation
 | Page | Contents |
 |---|---|
 | [docs/data.md](docs/data.md) | Dataset source, format, checksums, licence |
@@ -131,7 +132,7 @@ docs/                     extended documentation and screenshots
 | [docs/faq.md](docs/faq.md) | FAQ and limitations |
 | [docs/materials-overview.md](docs/materials-overview.md) | Original overview of the manuscript materials |
 
-## 📄 Papers
+## Papers
 
 - [Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139). [SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139), 2026.
 - [Memorised, Not Diagnosed? Auditing Near-duplicate Leakage, Calibration and Explanation Faithfulness in Brain Tumour MRI Classification](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020). [SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020), 2026.
@@ -141,22 +142,23 @@ docs/                     extended documentation and screenshots
 - [From Rule-Based Systems to Retrieval-Augmented LLMs: A Comparative Review of AI Approaches for Maize Pest and Disease Management in Punjab](https://ceapress.org/index.php/cpgdpe/article/view/428). [Cadernos de Pós-Graduação em Direito Político e Econômico](https://ceapress.org/index.php/cpgdpe/article/view/428), 2026.
 - [Wind-Aware Multi-Agent UAV Coordination for Targeted Pesticide Application: A Chemical Exposure and Occupational Health Risk Assessment for Fall Armyworm Management in Spring Maize, Punjab](https://jchr.org/index.php/JCHR/article/view/16788). [Journal of Chemical Health Risks](https://jchr.org/index.php/JCHR/article/view/16788), 2026.
 
-## 📝 Citation
+## Citation
 
 **Author · Profile:** [Nishtha Kalia](https://github.com/nishthaakalia)
 See [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-## ⚖️ Licence
+## Licence
 Code and documentation: MIT © 2026 Nishtha Kalia. The dataset in `data/` remains under its original UCI licence
 (see `docs/data.md`).
 
-## 🔗 Other repositories by Nishtha Kalia
+## Other repositories by Nishtha Kalia
 
 | Repository | Description | Live |
 |---|---|---|
 | [nishthaakalia](https://github.com/nishthaakalia/nishthaakalia) | My GitHub profile: Computer Vision & medical imaging AI portfolio, projects, publications and preprints | [profile](https://github.com/nishthaakalia) |
-| [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Brain tumour MRI classification (glioma, meningioma, pituitary, no tumour): near-duplicate leakage audit, calibrated EfficientNet-B0, 6 sanity-checked XAI methods, in-browser ONNX demo | [▶ open](https://nishthaakalia.github.io/brain-tumor-mri-classification/) |
-| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of seizure-type classifiers, with an interactive results explorer | [▶ open](https://nishthaakalia.github.io/beed-ml-study/) |
-| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence, calibration, conformal reliability and data efficiency, with an interactive results explorer | [▶ open](https://nishthaakalia.github.io/pan-cancer-classification/) |
+| [nishthaakalia.github.io](https://github.com/nishthaakalia/nishthaakalia.github.io) | Portfolio website: Computer Vision & Deep Learning Engineer (Medical Imaging AI), projects, research and publications | [Open](https://nishthaakalia.github.io/) |
+| [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Brain tumour MRI classification (glioma, meningioma, pituitary, no tumour): near-duplicate leakage audit, calibrated EfficientNet-B0, 6 sanity-checked XAI methods, in-browser ONNX demo | [Open](https://nishthaakalia.github.io/brain-tumor-mri-classification/) |
+| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of seizure-type classifiers, with an interactive results explorer | [Open](https://nishthaakalia.github.io/beed-ml-study/) |
+| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence, calibration, conformal reliability and data efficiency, with an interactive results explorer | [Open](https://nishthaakalia.github.io/pan-cancer-classification/) |
 | [responsible-ai-uci-adult](https://github.com/nishthaakalia/responsible-ai-uci-adult) | Responsible AI audit on UCI Adult: fairness with bootstrap CIs, SHAP/LIME/permutation explanation audit, governance crosswalk | — |
 | [Agentic-Engineering-Ebook](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) | *Agentic Engineering*: a practical notebook-book on building secure, human-centred multi-tenant SaaS with AI coding agents (my role: contributor) | — |

@@ -30,10 +30,10 @@ function lineChart(target, series, o = {}) {
   const X = x => m.l + (tx(x) - x0) / (x1 - x0 || 1) * (W - m.l - m.r);
   const Y = y => H - m.b - (y - y0) / (y1 - y0 || 1) * (H - m.t - m.b);
   let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${o.title || "chart"}">`;
-  for (let i = 0; i <= 5; i++) { const v = y0 + (y1 - y0) * i / 5, y = Y(v); s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="#e1e9fb"/><text x="${m.l - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="#4a5f8f">${fmt(v, o.yd ?? 2)}</text>`; }
-  [...new Set(xs)].forEach(x => { s += `<text x="${X(x)}" y="${H - m.b + 18}" text-anchor="middle" font-size="12" fill="#4a5f8f">${x}</text>`; });
-  s += `<text x="${(W + m.l) / 2}" y="${H - 10}" text-anchor="middle" font-size="13" fill="#1E3A6E">${o.xlabel || ""}</text>`;
-  s += `<text transform="translate(14 ${H / 2}) rotate(-90)" text-anchor="middle" font-size="13" fill="#1E3A6E">${o.ylabel || ""}</text>`;
+  for (let i = 0; i <= 5; i++) { const v = y0 + (y1 - y0) * i / 5, y = Y(v); s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="#E9DFC6"/><text x="${m.l - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="#5a6580">${fmt(v, o.yd ?? 2)}</text>`; }
+  [...new Set(xs)].forEach(x => { s += `<text x="${X(x)}" y="${H - m.b + 18}" text-anchor="middle" font-size="12" fill="#5a6580">${x}</text>`; });
+  s += `<text x="${(W + m.l) / 2}" y="${H - 10}" text-anchor="middle" font-size="13" fill="#0F1B3D">${o.xlabel || ""}</text>`;
+  s += `<text transform="translate(14 ${H / 2}) rotate(-90)" text-anchor="middle" font-size="13" fill="#0F1B3D">${o.ylabel || ""}</text>`;
   series.forEach(se => {
     s += `<polyline fill="none" stroke="${se.color}" stroke-width="3" stroke-linejoin="round" points="${se.points.map(p => X(p[0]) + "," + Y(p[1])).join(" ")}"/>`;
     se.points.forEach(p => { s += `<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4.5" fill="#fff" stroke="${se.color}" stroke-width="2.5"><title>${se.name}: x=${p[0]}, y=${fmt(p[1], 3)}</title></circle>`; });

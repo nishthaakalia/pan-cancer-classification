@@ -1,5 +1,5 @@
 /* Pan-Cancer study: results explorer. Data in web/data.js is built from the real data and quickstart results. */
-const BLUE = "#3E6FD8", PERI = "#8FA8F0", NAVY = "#1E3A6E", COLORS = ["#3E6FD8", "#E58AA8", "#4FB0A0", "#F0A15A", "#7B6FD8"];
+const BLUE = "#1F3A8A", PERI = "#9E1B32", NAVY = "#0F1B3D", COLORS = ["#1F3A8A", "#9E1B32", "#2E7D6B", "#C9962F", "#6B5BD2"];
 const Q = DATA.quickstart, pct = v => (100 * v).toFixed(2) + "%";
 
 (function stats() {
@@ -75,9 +75,9 @@ const views = [
       const xs = P.points.map(p => p[0]), ys = P.points.map(p => p[1]);
       const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
       const X = v => m + (v - x0) / (x1 - x0) * (W - 2 * m), Y = v => H - m - (v - y0) / (y1 - y0) * (H - 2 * m);
-      let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="PCA map of tumours coloured by cancer type"><rect x="0" y="0" width="${W}" height="${H}" fill="#f7faff" rx="12"/>`;
+      let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="PCA map of tumours coloured by cancer type"><rect x="0" y="0" width="${W}" height="${H}" fill="#FBF7EC" rx="12"/>`;
       P.points.forEach(p => { const on = hi < 0 || hi === p[2]; s += `<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${on ? 4 : 2.5}" fill="${COLORS[p[2]]}" opacity="${on ? .85 : .18}"><title>${P.classes[p[2]]}</title></circle>`; });
-      s += `<text x="${W / 2}" y="${H - 8}" text-anchor="middle" font-size="12" fill="#1E3A6E">PC1 (${(100 * P.explained[0]).toFixed(1)}% of variance)</text><text transform="translate(12 ${H / 2}) rotate(-90)" text-anchor="middle" font-size="12" fill="#1E3A6E">PC2 (${(100 * P.explained[1]).toFixed(1)}%)</text></svg>`;
+      s += `<text x="${W / 2}" y="${H - 8}" text-anchor="middle" font-size="12" fill="#0F1B3D">PC1 (${(100 * P.explained[0]).toFixed(1)}% of variance)</text><text transform="translate(12 ${H / 2}) rotate(-90)" text-anchor="middle" font-size="12" fill="#0F1B3D">PC2 (${(100 * P.explained[1]).toFixed(1)}%)</text></svg>`;
       s += `<div class="legend">${P.classes.map((c, i) => `<span><i style="background:${COLORS[i]}"></i>${c} (n = ${M.n[c]})</span>`).join("")}</div>`;
       $("#chart").innerHTML = s;
       if (hi >= 0) {
