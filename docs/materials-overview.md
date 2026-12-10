@@ -1,7 +1,7 @@
 # Pan-Cancer tumour-type classification: leakage, equivalence, conformal reliability and data efficiency
 
 Materials for the manuscript "What Near-Perfect Accuracy Does and Does Not Show on the UCI TCGA Pan-Cancer RNA-Seq
-Dataset: Leakage, Equivalence, Conformal Reliability and Data Efficiency" (Nishtha Kalia, joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML).
+Dataset: Leakage, Equivalence, Conformal Reliability and Data Efficiency" (Nishtha Kalia).
 `CHANGES.md` covers the study summary, the contributions and the changes from earlier versions.
 
 ## Folder layout

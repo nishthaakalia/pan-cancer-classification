@@ -19,8 +19,6 @@
 
 </div>
 
-> Research work carried out as part of the **6-Month Industrial Training & Certification Program in Artificial Intelligence and Machine Learning**, jointly offered by [IIT Ropar](https://www.iitrpr.ac.in/) and [NIELIT Ropar](https://www.nielit.gov.in/ropar/), under MeitY, Govt. of India.
-
 ---
 
 ## What I built
@@ -36,7 +34,6 @@ This is my research archive for the Pan-Cancer tumour-type study, published and 
 This repository is part of my research portfolio: see **[Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#research-experience)** for all my projects and publications.
 - Co-authored the preprint [Leakage Hidden Behind the Ceiling? Equivalence, Conformal Reliability and Data Efficiency on the UCI TCGA Pan-Cancer RNA-Seq Dataset](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178) ([SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)).
 - Published the research archive (Git LFS dataset), a reproducible quickstart and the [live results explorer](https://nishthaakalia.github.io/pan-cancer-classification/).
-- Research carried out during the joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML.
 
 ## Overview
 The UCI *gene expression cancer RNA-Seq* dataset (801 TCGA tumours × 20,531 genes, five cancer types: BRCA, COAD,

@@ -3,7 +3,7 @@
 **Study:** What Near-Perfect Accuracy Does and Does Not Show on the UCI TCGA Pan-Cancer RNA-Seq Dataset: Leakage,
 Equivalence, Conformal Reliability and Data Efficiency
 
-**Author:** Nishtha Kalia, joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML.
+**Author:** Nishtha Kalia.
 ORCID 0009-0006-7522-1221.
 
 **Version:** revised version, 16 October 2026. It replaces the earlier versions of the manuscript, slides and code.
