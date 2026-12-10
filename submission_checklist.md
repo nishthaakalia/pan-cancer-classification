@@ -3,7 +3,7 @@
 Checked against the full-paper guidelines (all 23 sections) and nielitbioai.org on 16 Oct 2026. The website adds only: submission through Microsoft CMT, double-blind review, and the dates. There is no template, copyright form, page limit or plagiarism threshold published.
 
 ## Files to upload
-- paper/PanCancer_paper_review_anonymised.docx + .pdf (double-blind) **or** PanCancer_paper_camera_ready.docx + .pdf (if author details are required)
+- paper/PanCancer_paper_review_anonymised.docx + .pdf (double-blind); published preprint: [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)
 - supplementary/PanCancer_supplementary.docx + .pdf
 - supplementary/PanCancer_code_S1.zip (only if the portal allows it)
 - cover_letter/PanCancer_cover_letter.docx / .pdf (if asked for)

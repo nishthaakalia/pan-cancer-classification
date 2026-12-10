@@ -14,7 +14,7 @@ data/
   labels.csv              cancer type per sample (BRCA, COAD, KIRC, LUAD, PRAD)
 paper/
   PanCancer_paper_review_anonymised.docx / .pdf   double-blind review copy (author details removed)
-  PanCancer_paper_camera_ready.docx / .pdf        camera-ready copy
+  README.md                                     points to the published preprint on SSRN (https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)
 supplementary/
   PanCancer_supplementary.docx / .pdf             Supplementary Sections S1-S12
   PanCancer_code_S1.zip                           code (Supplementary File S1)

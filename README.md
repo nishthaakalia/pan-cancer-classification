@@ -113,7 +113,7 @@ CHANGES.md                reviewer summary: findings, contributions, changes, re
 submission_checklist.md   check against the NIELIT Bio-AI Conclave 2026 guidelines
 code/                     study analysis pipeline (run_all.py, src/, requirements.txt)
 data/                     data.csv (Git LFS, 206 MB) and labels.csv, INCLUDED
-paper/                    review (anonymised) and camera-ready manuscripts; paper/IJCRT/ journal-format version
+paper/                    anonymised review copy, paper/README.md (link to the published preprint) and paper/IJCRT/ journal-format version
 supplementary/            Supplementary Sections S1–S12 and code archive S1
 presentation/             conference deck and speaker notes
 cover_letter/             cover letter
