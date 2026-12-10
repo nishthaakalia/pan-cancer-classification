@@ -32,7 +32,7 @@ This is my research archive for the Pan-Cancer tumour-type study, published and 
 - **Documented** the work with an extended `docs/` set and a figure gallery in [`docs/screenshots/`](docs/screenshots/).
 
 ## 🔬 Research highlights
-This repository is part of my research portfolio: see **[🔬 Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#-research-experience)** for all my projects and publications.
+This repository is part of my research portfolio: see **[🔬 Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#--research-experience)** for all my projects and publications.
 - Co-authored the preprint [Leakage Hidden Behind the Ceiling? Equivalence, Conformal Reliability and Data Efficiency on the UCI TCGA Pan-Cancer RNA-Seq Dataset](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178) ([SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)).
 - Published the research archive (Git LFS dataset), a reproducible quickstart and the [live results explorer](https://nishthaakalia.github.io/pan-cancer-classification/).
 - Research carried out during the joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML.
