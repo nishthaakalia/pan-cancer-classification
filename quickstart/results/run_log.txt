@@ -1,0 +1,8 @@
+data: 801 tumours x 20264 genes, classes=['BRCA', 'COAD', 'KIRC', 'LUAD', 'PRAD']
+[1] 5-fold CV (in-fold selection, 100 genes): accuracy=0.9963 macro-F1=0.9969
+[3] ECE = 0.0040
+[2] real labels: {'10': {'leaky_acc': 0.9513276397515528, 'infold_acc': 0.9075776397515527}, '100': {'leaky_acc': 0.9949999999999999, 'infold_acc': 0.9962500000000001}}
+[2] permuted labels: {'10': {'leaky_acc': 0.38076086956521743, 'infold_acc': 0.33339285714285716}, '100': {'leaky_acc': 0.3707919254658385, 'infold_acc': 0.2746583850931677}}
+[4] conformal: {'90': {'coverage': 0.8875621890547263, 'mean_set_size': 0.8875621890547263}, '95': {'coverage': 0.9542288557213929, 'mean_set_size': 0.9542288557213929}, '99': {'coverage': 0.9920398009950248, 'mean_set_size': 0.9960199004975123}}
+[5] data efficiency: {'2': 0.9474, '5': 0.9927, '10': 0.9922, '20': 0.9951, '40': 0.9959, '80': 0.9952}
+done in 14s -> results/quickstart_results.json

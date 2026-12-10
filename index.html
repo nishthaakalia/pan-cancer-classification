@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pan-Cancer Tumour-Type Classification · Leakage, equivalence and conformal reliability · Nishtha Kalia</title>
+<meta name="description" content="What near-perfect accuracy does and does not show on the UCI TCGA Pan-Cancer RNA-Seq dataset: leakage audit, model equivalence, calibration, conformal reliability and data efficiency. Interactive results explorer, figures and a reproducible quickstart. By Nishtha Kalia.">
+<meta name="keywords" content="pan-cancer classification, TCGA, RNA-Seq, gene expression, data leakage, conformal prediction, calibration, data efficiency, scikit-learn, Nishtha Kalia">
+<meta property="og:title" content="Pan-Cancer tumour-type classification: leakage, equivalence and conformal reliability">
+<meta property="og:description" content="Interactive results explorer for the UCI TCGA Pan-Cancer RNA-Seq study.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nishthaakalia.github.io/pan-cancer-classification/">
+<link rel="canonical" href="https://nishthaakalia.github.io/pan-cancer-classification/">
+<link rel="icon" href="web/rose.png">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header class="hero">
+  <img class="rose" src="web/rose.png" alt="Blue rose icon">
+  <h1>Pan-Cancer Tumour-Type Classification</h1>
+  <p class="sub">What near-perfect accuracy does and does not show on the UCI TCGA Pan-Cancer RNA-Seq dataset: leakage, equivalence, conformal reliability and data efficiency</p>
+  <div class="badges">
+    <a class="badge primary" href="#explorer">Open the results explorer</a>
+    <a class="badge" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178">Preprint (SSRN)</a>
+    <a class="badge" href="https://github.com/nishthaakalia/pan-cancer-classification">GitHub repository</a>
+    <a class="badge" href="https://github.com/nishthaakalia">Nishtha Kalia</a>
+  </div>
+</header>
+<nav class="top"><a href="#overview">Overview</a><a href="#results">Results</a><a href="#explorer">Explorer</a><a href="#figures">Figures</a><a href="#papers">Papers</a><a href="#run">Run it</a></nav>
+<main>
+<section id="overview">
+  <h2>Overview</h2>
+  <p>The UCI <em>gene expression cancer RNA-Seq</em> dataset (801 TCGA tumours × 20,531 genes, five cancer types: BRCA, COAD, KIRC, LUAD, PRAD) is widely used to report near-perfect tumour-type classification. This study asks <b>what such accuracies can and cannot support</b>. It does not propose a new classifier: it audits leakage, compares models with equivalence statistics, measures calibration and conformal reliability, and studies data efficiency.</p>
+  <div class="grid" id="stats"></div>
+  <p class="note">Research carried out during the joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI &amp; ML. Study-level numbers are quoted from the paper and <code>docs/results.md</code>; quickstart numbers are produced by <code>quickstart/run_quickstart.py</code> on the data in this repository. The two are labelled separately below.</p>
+</section>
+<img class="divider" src="web/divider.svg" alt="Decorative divider of blue roses and nemophila flowers">
+
+<section id="results">
+  <h2>Results <small>Key findings of the study (from the paper) next to the quickstart reproduction</small></h2>
+  <div id="findings"></div>
+  <h3>Quickstart reproduction (this repository's data)</h3>
+  <div id="qsTable"></div>
+</section>
+
+<section id="explorer">
+  <h2>Interactive explorer <small>Pre-computed results and real data, running entirely in your browser</small></h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="card" id="panel"></div>
+</section>
+
+<section id="figures">
+  <h2>Figures <small>From the paper and the quickstart; also stored in <code>docs/screenshots/</code></small></h2>
+  <div class="figs">
+    <figure><img loading="lazy" src="docs/screenshots/study_leakage_audit.png" alt="Leaky versus in-fold gene selection accuracy with real and permuted labels"><figcaption>Leakage audit: leaky vs in-fold gene selection, real and permuted labels (paper figure).</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/study_reliability_conformal.png" alt="Reliability diagram, conformal coverage and set types"><figcaption>Calibration, conformal coverage and set types (paper figure).</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/study_learning_curves.png" alt="Learning curves and leakage bias versus dataset size"><figcaption>Learning curves and leakage bias vs sample size (paper figure).</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/quickstart_leakage_permuted.png" alt="Quickstart leakage audit on permuted labels"><figcaption>Quickstart: leaky vs in-fold selection on permuted labels.</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/quickstart_conformal.png" alt="Quickstart split-conformal coverage"><figcaption>Quickstart: split-conformal coverage.</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/quickstart_data_efficiency.png" alt="Quickstart data efficiency curve"><figcaption>Quickstart: macro-F1 vs training tumours per class.</figcaption></figure>
+  </div>
+</section>
+
+<section id="papers">
+  <h2>Papers</h2>
+  <ul class="papers">
+    <li class="here"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178">Leakage Hidden Behind the Ceiling? Equivalence, Conformal Reliability and Data Efficiency on the UCI TCGA Pan-Cancer RNA-Seq Dataset</a>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178">SSRN preprint</a>, 2026. <em>(this project)</em></li>
+    <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020">Memorised, Not Diagnosed? Auditing Near-duplicate Leakage, Calibration and Explanation Faithfulness in Brain Tumour MRI Classification</a>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020">SSRN preprint</a>, 2026.</li>
+    <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139">Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset</a>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139">SSRN preprint</a>, 2026.</li>
+    <li><a href="https://zenodo.org/records/23959426">An Integrated Responsible AI Framework for Fairness, Interpretability, and Ethical Governance: A Provenance-Anchored, Auditable Evaluation on the UCI Adult Benchmark</a>. <a href="https://zenodo.org/records/23959426">Zenodo</a>, 2026.</li>
+    <li><a href="https://ceapress.org/index.php/cpgdpe/article/view/428">From Rule-Based Systems to Retrieval-Augmented LLMs: A Comparative Review of AI Approaches for Maize Pest and Disease Management in Punjab</a>. <a href="https://ceapress.org/index.php/cpgdpe/article/view/428">Cadernos de Pós-Graduação em Direito Político e Econômico</a>, 2026.</li>
+    <li><a href="https://jchr.org/index.php/JCHR/article/view/16788">Wind-Aware Multi-Agent UAV Coordination for Targeted Pesticide Application: A Chemical Exposure and Occupational Health Risk Assessment for Fall Armyworm Management in Spring Maize, Punjab</a>. <a href="https://jchr.org/index.php/JCHR/article/view/16788">Journal of Chemical Health Risks</a>, 2026.</li>
+  </ul>
+</section>
+
+<section id="run">
+  <h2>Run it <small>Reproducible quickstart, about 15 seconds on 8 CPU cores</small></h2>
+<pre><code>git lfs install
+git clone https://github.com/nishthaakalia/pan-cancer-classification.git
+cd pan-cancer-classification/quickstart
+pip install -r requirements.txt
+python run_quickstart.py          # writes results/ and figures/
+python run_quickstart.py --quick  # smoke test</code></pre>
+  <p>The full study pipeline (about 1.5–2 h on 8 vCPUs) is in <code>code/</code>: <code>python run_all.py</code>.</p>
+</section>
+</main>
+<footer>
+  <img src="web/garland.svg" alt="Garland of blue roses and nemophila flowers" style="width:min(520px,80%)"><br>
+  Code and documentation: MIT © 2026 Nishtha Kalia · The dataset keeps its original UCI licence ·
+  <a href="https://github.com/nishthaakalia/pan-cancer-classification">GitHub</a> · <a href="https://github.com/nishthaakalia">Profile</a>
+</footer>
+<script src="web/common.js"></script>
+<script src="web/data.js"></script>
+<script src="web/app.js"></script>
+</body>
+</html>
