@@ -3,8 +3,8 @@
 **Study:** What Near-Perfect Accuracy Does and Does Not Show on the UCI TCGA Pan-Cancer RNA-Seq Dataset: Leakage,
 Equivalence, Conformal Reliability and Data Efficiency
 
-**Author:** Er. Rishabh Aryan, M.Tech (Artificial Intelligence and Data Science), Department of Computer Science and
-Engineering, Indian Institute of Information Technology Bhagalpur, Bihar, India. ORCID 0009-0004-7595-9440.
+**Author:** Nishtha Kalia, joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML.
+ORCID 0009-0006-7522-1221.
 
 **Version:** revised version, 16 October 2026. It replaces the earlier versions of the manuscript, slides and code.
 
@@ -79,7 +79,7 @@ propose a new classifier.
 |---|---|---|---|
 | Gene names | Gene symbols (e.g. ESR1, KLK3) attached to anonymised columns, with hand-set weights and claimed KEGG/COSMIC checks | No gene symbols; genes reported only by their anonymised UCI index, with selection frequency and coefficients | The UCI release uses dummy names (gene_0 ... gene_20530); the symbols could not have come from the data |
 | Document files | DOCX with corrupted text (unescaped characters) | Rebuilt DOCX and PDF, checked page by page | File integrity |
-| Affiliation and metadata | Wrong affiliation; publication-target and "proposed publication" lines | Correct IIIT Bhagalpur affiliation and ORCID; anonymised review copy and camera-ready copy | Accuracy; double-blind review |
+| Affiliation and metadata | Wrong affiliation; publication-target and "proposed publication" lines | Affiliation and ORCID updated; anonymised review copy and camera-ready copy | Accuracy; double-blind review |
 | Evaluation | Single 5-fold CV; softmax presented as the proposed best model | 10x5 repeated CV, seven classifiers plus baseline, corrected CIs; softmax ranks 4th of 7 and is not called best | Single splits cannot separate models differing by a few samples |
 | Framing | "Leakage-free benchmark"; dataset presented as a leakage check | Leakage quantified: it barely changes accuracy here at full size; dataset cannot reveal leakage | The audit showed the original premise was weak; reported honestly |
 | Statistics | Paired tests only against softmax; "no model is better" | All 21 pairs with Holm, TOST equivalence, Bayesian test, minimum detectable difference; claim scoped to what is shown | A non-significant result is not equivalence |

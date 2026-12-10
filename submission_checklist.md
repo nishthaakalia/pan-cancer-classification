@@ -14,14 +14,14 @@ Checked against the full-paper guidelines (all 23 sections) and nielitbioai.org 
 ## Item-by-item
 | # | Guideline item | Status | Evidence / action |
 |---|---|---|---|
-| 1 | §2 Track | Needs Rishabh | Track 2 stated; Track 3 noted as secondary in cover letter |
+| 1 | §2 Track | Needs Nishtha Kalia | Track 2 stated; Track 3 noted as secondary in cover letter |
 | 2 | §1 Scope: original full research paper | Met | Original research audit and benchmark |
-| 3 | §3 Originality, no simultaneous submission | Needs Rishabh | Confirm; cover letter has [Confirm] tags |
-| 4 | §3 All contributors listed and approved | Needs Rishabh | Author Contributions section added with placeholders |
+| 3 | §3 Originality, no simultaneous submission | Needs Nishtha Kalia | Confirm; cover letter has [Confirm] tags |
+| 4 | §3 All contributors listed and approved | Needs Nishtha Kalia | Author Contributions section added with placeholders |
 | 5 | §3 vi Datasets, software and tools acknowledged | Met | Datasets cited with DOIs; software cited; Acknowledgements present |
-| 6 | §3 vii / §17 Conflict-of-interest declaration | Partial (Needs Rishabh) | Section present; wording marked [To confirm] |
+| 6 | §3 vii / §17 Conflict-of-interest declaration | Partial (Needs Nishtha Kalia) | Section present; wording marked [To confirm] |
 | 7 | §4 One DOCX + one identical PDF (manuscript and supplement) | Met | PDFs converted from the DOCX; text checked to match |
-| 8 | §4 No extra versions or duplicate files | Needs Rishabh | Upload only ONE paper copy (anonymised or camera-ready); code ZIP needs organiser OK |
+| 8 | §4 No extra versions or duplicate files | Needs Nishtha Kalia | Upload only ONE paper copy (anonymised or camera-ready); code ZIP needs organiser OK |
 | 9 | §5 Editable Word file | Met | DOCX built from script |
 | 10 | §6 English, double spacing | Met | Body, headings and (now) table notes double-spaced; table cells single (normal practice) |
 | 11 | §6 Page numbers | Met | PAGE field in footer |
@@ -32,7 +32,7 @@ Checked against the full-paper guidelines (all 23 sections) and nielitbioai.org 
 | 16 | §7 Related work | Met | Section 2 |
 | 17 | §8 Title, author names, affiliation, department, city, country | Met / Partial | Camera-ready copy; anonymised copy removes them |
 | 18 | §8 Corresponding author with *, 'Corresponding Author', email, ORCID | Met | Camera-ready page 1 |
-| 19 | §8 vs double-blind review on website | Needs Rishabh | Ask organisers which copy to upload |
+| 19 | §8 vs double-blind review on website | Needs Nishtha Kalia | Ask organisers which copy to upload |
 | 20 | §9 Abstract without citations; keywords after abstract | Met | Abstract has no citations; Keywords line follows |
 | 21 | §11 Methods: data, models, validation, metrics, statistics | Met | Section 3 |
 | 22 | §11/§15 Software and computational environment | Met (fixed) | Versions, hardware and rerun script stated |
@@ -42,11 +42,11 @@ Checked against the full-paper guidelines (all 23 sections) and nielitbioai.org 
 | 26 | §14 Table titles ≤15 words, above table; notes ≤300 words | Met | Longest title 14 words; notes asserted ≤300 words in build |
 | 27 | §14 Editable tables, not images; colour not essential | Met | All tables are Word tables |
 | 28 | §15 Data Availability Statement | Met (placeholder link) | Dataset DOI given; repository link and licence are placeholders |
-| 29 | §15 Software name, repository, version, language, OS, dependencies, licence | Partial (fixed what can be) | Added to Data Availability; repository/DOI/licence need Rishabh |
+| 29 | §15 Software name, repository, version, language, OS, dependencies, licence | Partial (fixed what can be) | Added to Data Availability; repository/DOI/licence need Nishtha Kalia |
 | 30 | §16 Ethics: approval, consent, privacy | Met | Ethics Statement (public de-identified data; not required) |
-| 31 | §17 Generative-AI declaration | Partial (Needs Rishabh) | Accurate draft present, marked placeholder |
-| 32 | Funding statement | Partial (Needs Rishabh) | Separate Funding section added with placeholder (fixed) |
-| 33 | Author contributions | Partial (Needs Rishabh) | Section added with placeholder (fixed) |
+| 31 | §17 Generative-AI declaration | Partial (Needs Nishtha Kalia) | Accurate draft present, marked placeholder |
+| 32 | Funding statement | Partial (Needs Nishtha Kalia) | Separate Funding section added with placeholder (fixed) |
+| 33 | Author contributions | Partial (Needs Nishtha Kalia) | Section added with placeholder (fixed) |
 | 34 | §17 Acknowledgements | Met | Present |
 | 35 | §18 In-text numeric citations [1], [2,3], [4–6], first-appearance order | Met | Generated automatically in order of first citation |
 | 36 | §18 Reference format 'Author AA. Title. Journal. Year;Vol:pages.' | Met | All references in this style (DOIs appended) |
@@ -54,9 +54,9 @@ Checked against the full-paper guidelines (all 23 sections) and nielitbioai.org 
 | 38 | §19 Supplementary file clearly named and cited in text | Met | 'Supplementary File S1' and Sections S-numbers cited |
 | 39 | §21 No third-party copyrighted material | Met | All figures are original |
 | 40 | §22 Cover letter / author declaration | Met (fixed, needs signature) | cover_letter/ DOCX + PDF added |
-| 41 | §4 Author registration after acceptance | Needs Rishabh | Opens 15 Nov 2026 |
+| 41 | §4 Author registration after acceptance | Needs Nishtha Kalia | Opens 15 Nov 2026 |
 
-## Still needs Rishabh (before upload)
+## Still needs Nishtha Kalia (before upload)
 1. **Double-blind vs guideline section 8.** The website says submissions get double-blind review, while the guidelines ask for full author details on page 1. Ask the organisers (conference@nielitbioai.org) which copy to upload; until then, upload the anonymised copy to CMT and keep the camera-ready copy for acceptance.
 2. **Declarations:** finalise the Generative-AI declaration (keep it accurate: AI agents wrote the code, ran the experiments and drafted the text), and confirm the conflict-of-interest and funding statements.
 3. **Authorship:** confirm the author list, author contributions, the corresponding author and ORCIDs; all authors must approve the final version (section 3 iv–v).
